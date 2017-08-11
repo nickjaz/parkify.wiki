@@ -56,8 +56,8 @@
 * Nonexistent Id
   * expect `404` status code.
 ## `TEST` Directory Structure
-* `test`
-   *`lot`
-     *`get-test.js`
-     *`post-test.js`
+* Create `test`
+   *Create `lot` in `test`
+     *Create `get-test.js`
+     
 
