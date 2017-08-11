@@ -40,7 +40,7 @@
 ## `POST` Routes
 * Valid Request
   * expect `201` status code.
-  * expect updated property values.
+  * expect a location header containing the newly created resource's URI.
 * Unauthorized Request
   * expect `401` status code.
 * Nonexistent Id
