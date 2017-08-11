@@ -55,3 +55,9 @@
   * expect `401` status code.
 * Nonexistent Id
   * expect `404` status code.
+## `TEST` Directory Structure
+* `test`
+   *`lot`
+     *`get-test.js`
+     *`post-test.js`
+
