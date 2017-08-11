@@ -1,6 +1,6 @@
 # Router Tests
 
-##`GET` Routes
+## `GET` Routes
 * Valid Request
   * expect `200` status code.
   * expect correct property values.
