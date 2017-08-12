@@ -43,8 +43,6 @@
   * expect a location header containing the newly created resource's URI.
 * Unauthorized Request
   * expect `401` status code.
-* Nonexistent Id
-  * expect `404` status code.
 * Invalid Data
   * expect `400` status code.
 ## `DELETE` Routes
